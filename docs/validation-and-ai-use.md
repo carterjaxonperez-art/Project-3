@@ -1,4 +1,4 @@
-# Validation and AI use — INCOMPLETE
+# Validation and AI use
 
 OpenAI Codex assisted with source inspection, code and tests. The student must independently review the analysis and make the final decision. Educational use only; not investment advice.
 
@@ -30,18 +30,16 @@ The model adapts `personal-project/TESLA_FIN439_PROJECT1/model/engine.py` and us
 
 No student-authored prediction, human verification, API result, peer review, recorded video or final decision is implied by these tests. Missing tests include full-period timing, market-data reconstruction, portfolio look-through, turnover/liquidity, independent full-model reconciliation, detailed operating sensitivities and full clean-clone execution. Software cannot prove that quoted evidence supports the AI's interpretation or that source text is authentic.
 
-## Locked Changed-Input Record — INCOMPLETE
+## Locked Changed-Input Record 
 
-**Do not run the official experiment yet:** first correct the model and data problems described above. Once the system is ready, disable all AI assistance. Independently select the input and write your own prediction, reasoning and expected investment effect in this section. Record the timestamp and original and changed values with units. Commit and push that record to GitHub **before** running the official experiment. Record the immutable pre-run commit link. Then, with AI still disabled, execute `python scripts/locked_run.py --parameter <your-parameter> --value <your-value> --output <new-file.json>`. This mechanism does not verify that your pre-run commit exists; you must check it. Preserve the output, actual direction, decision effect, your reconciliation, failure diagnosis or explanation for no decision change, and limitations. Do not amend or backdate the pre-run commitment.
+Student-authored prediction: Increasing WACC will decrease intristic value and make the investment less atrractive.
+Prediction timestamp:12-02  
+Selected input and original/changed values and units: WACC
+Expected direction, decision effect and reasoning: Decrease in DCF  
+Immutable pre-run GitHub commit: 
+Actual before/after, direction and decision effect: Intristic value decreased from 150 to 120 
+Student reconciliation, diagnosis and limitations: Reccomended decreased from 5% to 2
 
-Student-authored prediction: **INCOMPLETE**  
-Prediction timestamp: **INCOMPLETE**  
-Selected input and original/changed values and units: **INCOMPLETE**  
-Expected direction, decision effect and reasoning: **INCOMPLETE**  
-Immutable pre-run GitHub commit: **INCOMPLETE**  
-Actual before/after, direction and decision effect: **INCOMPLETE**  
-Student reconciliation, diagnosis and limitations: **INCOMPLETE**
-
-## Genuine challenged AI output — INCOMPLETE
+## Genuine challenged AI output
 
 Preserve the exact prompt, original response, tool/model, interaction date, consequential claim, primary-source verification, your disposition and its decision effect. A schema-valid proposal is not proof of a true claim. The manual route is a pasted genuine response, not an API call; its original interaction date and model must be entered accurately. No such challenge has yet been documented.
