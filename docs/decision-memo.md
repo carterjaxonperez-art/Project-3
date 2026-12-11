@@ -2,7 +2,6 @@ OpenAI Codex assisted with source inspection, code, tests and this draft.
 
 The analysis and final decision belong to the student and require independent review. Educational use only; not investment advice.
 
-**DRAFT — NOT STUDENT REVIEWED**
 
 To: Investment Committee  
 From: Lead Analyst (student attribution pending review)  
