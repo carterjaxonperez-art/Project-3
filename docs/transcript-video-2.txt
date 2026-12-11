@@ -1,0 +1,673 @@
+Transcript from supplied subtitle file. Speaker name redacted for repository privacy. Captions are unverified and require student review against the recording.
+
+1
+00:00:01,550 --> 00:00:03,070
+Hello, my name is [name redacted]. This is
+
+2
+00:00:03,070 --> 00:00:05,150
+the technical overview of that capital
+
+3
+00:00:05,150 --> 00:00:08,110
+decision lab. So I use the generative AI
+
+4
+00:00:09,150 --> 00:00:10,910
+to assist with software development,
+
+5
+00:00:10,910 --> 00:00:12,990
+debugging, documentation, financial
+
+6
+00:00:13,230 --> 00:00:15,390
+assumption analysis, analytical judgment,
+
+7
+00:00:15,390 --> 00:00:17,750
+final committee, all on my own. Once
+
+8
+00:00:17,750 --> 00:00:19,470
+again, this is just for educational
+
+9
+00:00:19,470 --> 00:00:21,910
+purposes, not actual investment device.
+
+10
+00:00:21,910 --> 00:00:23,350
+So this video, I'm going to be
+
+11
+00:00:23,350 --> 00:00:26,030
+demonstrating the system architecture,
+
+12
+00:00:26,030 --> 00:00:28,960
+financial methodology,cross-component
+
+13
+00:00:28,960 --> 00:00:31,080
+integration, validation procedures, and
+
+14
+00:00:31,120 --> 00:00:33,920
+reproducibility. So this is
+
+15
+00:00:33,920 --> 00:00:36,360
+my readme file. So this lab is a
+
+16
+00:00:36,360 --> 00:00:38,320
+Python-based web application
+
+17
+00:00:40,320 --> 00:00:43,280
+built using Streamlit. The readme
+
+18
+00:00:43,280 --> 00:00:45,760
+provides installation instructions,
+
+19
+00:00:45,760 --> 00:00:47,640
+dependencies, and execution steps
+
+20
+00:00:47,640 --> 00:00:49,840
+intended to allow independent user to
+
+21
+00:00:49,840 --> 00:00:52,240
+reproduce my application without my
+
+22
+00:00:52,240 --> 00:00:53,920
+assistance. So the application runs
+
+23
+00:00:53,920 --> 00:00:55,840
+locally and provides an interactive
+
+24
+00:00:56,290 --> 00:00:59,010
+committee overview, corporate
+
+25
+00:00:59,010 --> 00:01:00,810
+valuation, portfolio and risk, AI
+
+26
+00:01:00,810 --> 00:01:03,210
+assumption challenger, and evidence and
+
+27
+00:01:03,210 --> 00:01:05,210
+reporting. Reproducibility is important
+
+28
+00:01:05,210 --> 00:01:07,930
+because an independent financial
+
+29
+00:01:07,930 --> 00:01:09,370
+reviewer must be able to evaluate the
+
+30
+00:01:09,370 --> 00:01:12,330
+systems rather than solely rely on my
+
+31
+00:01:13,690 --> 00:01:14,650
+interpretation.
+
+32
+00:01:17,130 --> 00:01:19,050
+So we're going to move on to some of that
+
+33
+00:01:19,050 --> 00:01:21,810
+code here. So this is the
+
+34
+00:01:21,810 --> 00:01:24,260
+corporate finance component thatThis uses
+
+35
+00:01:24,260 --> 00:01:25,500
+a discounted cash flow
+
+36
+00:01:27,740 --> 00:01:30,380
+methodology to estimate Tesla's
+
+37
+00:01:30,380 --> 00:01:33,100
+intrinsic enterprise
+
+38
+00:01:33,100 --> 00:01:36,020
+and equity value. The retained financial
+
+39
+00:01:36,020 --> 00:01:38,460
+baseline belongs to the fiscal year 2025
+
+40
+00:01:38,460 --> 00:01:40,220
+revenue of approximately
+
+41
+00:01:42,860 --> 00:01:43,980
+$95 billion. The
+
+42
+00:01:45,500 --> 00:01:47,420
+system forecasts revenue, earnings before
+
+43
+00:01:47,420 --> 00:01:49,500
+interest and taxes, depreciation, and
+
+44
+00:01:49,500 --> 00:01:52,470
+amortization. capital expenditures
+
+45
+00:01:52,470 --> 00:01:54,950
+and changes in net working capital free
+
+46
+00:01:54,950 --> 00:01:57,110
+cash flow to the firm is calculated as
+
+47
+00:01:57,110 --> 00:01:59,350
+after tax operating income plus
+
+48
+00:01:59,350 --> 00:02:02,150
+depreciation and amortization minus the
+
+49
+00:02:02,150 --> 00:02:04,310
+capital expenditures and changes in net
+
+50
+00:02:04,390 --> 00:02:07,270
+working capital uh all the future cash
+
+51
+00:02:07,270 --> 00:02:10,150
+flows are
+
+52
+00:02:10,150 --> 00:02:12,790
+discontinued using the average cost of
+
+53
+00:02:12,790 --> 00:02:15,570
+capitalThe system
+
+54
+00:02:15,570 --> 00:02:18,010
+contains bare base and bull scenarios to
+
+55
+00:02:18,010 --> 00:02:20,010
+address uncertainty and evaluate
+
+56
+00:02:20,010 --> 00:02:22,050
+sensitivity to material operating
+
+57
+00:02:22,050 --> 00:02:24,570
+assumptions. Capital expenditure is
+
+58
+00:02:24,570 --> 00:02:27,450
+particularly important because increased
+
+59
+00:02:27,610 --> 00:02:30,210
+investment. Spending
+
+60
+00:02:30,210 --> 00:02:32,690
+reduces near-term cash flow holding other
+
+61
+00:02:32,690 --> 00:02:35,450
+assumptions constant. So
+
+62
+00:02:35,930 --> 00:02:38,570
+can look at a few things in this code
+
+63
+00:02:38,570 --> 00:02:41,410
+here. We see the first
+
+64
+00:02:41,490 --> 00:02:44,250
+FY 2025 revenue. We have the current
+
+65
+00:02:44,250 --> 00:02:47,090
+assumption there. 2026 automated gross
+
+66
+00:02:47,090 --> 00:02:49,730
+margin. 2026
+
+67
+00:02:49,730 --> 00:02:52,530
+capital expenditure, which is
+
+68
+00:02:52,530 --> 00:02:54,370
+26 billion. We see the WAC, we see
+
+69
+00:02:54,370 --> 00:02:56,610
+terminal growth rate and the forecast tax
+
+70
+00:02:56,610 --> 00:02:56,930
+rate.
+
+71
+00:03:02,530 --> 00:03:04,210
+Back to this.
+
+72
+00:03:17,690 --> 00:03:19,250
+All right, so if we take a look at the
+
+73
+00:03:20,010 --> 00:03:21,970
+left sidebar here, so the investment
+
+74
+00:03:21,970 --> 00:03:24,010
+component operates under a proposed $1
+
+75
+00:03:24,170 --> 00:03:26,730
+million portfolio mandate with an
+
+76
+00:03:26,730 --> 00:03:28,370
+illustrative five-year investment
+
+77
+00:03:28,370 --> 00:03:31,130
+horizon. The current portfolio
+
+78
+00:03:31,130 --> 00:03:33,690
+consists of 60% VT, 40%
+
+79
+00:03:34,010 --> 00:03:36,970
+BIO, 0% directly allocated to Tesla. The
+
+80
+00:03:36,970 --> 00:03:38,970
+proposed mandate incorporates a 8%
+
+81
+00:03:40,170 --> 00:03:43,010
+maximum direct Tesla concentration, a
+
+82
+00:03:43,010 --> 00:03:45,290
+3% Treasury Bill Reserve, and a 10%
+
+83
+00:03:45,290 --> 00:03:47,930
+maximummodeled portfolio stress
+
+84
+00:03:47,930 --> 00:03:50,650
+loss. These constraints incorporate
+
+85
+00:03:50,650 --> 00:03:52,970
+concentration risk, liquidity risk,
+
+86
+00:03:52,970 --> 00:03:54,970
+downside risk, and capital preservation.
+
+87
+00:03:55,770 --> 00:03:57,370
+The corporate valuation is intended to
+
+88
+00:03:57,370 --> 00:04:00,170
+provide material input for portfolio
+
+89
+00:04:00,170 --> 00:04:02,810
+sizing. A favorable valuation loan is
+
+90
+00:04:03,690 --> 00:04:05,450
+not sufficient because an investment must
+
+91
+00:04:05,450 --> 00:04:07,050
+also satisfy the risks.
+
+92
+00:04:08,410 --> 00:04:10,930
+The system also
+
+93
+00:04:10,930 --> 00:04:13,770
+retains a historical 60/40
+
+94
+00:04:13,770 --> 00:04:16,630
+benchmark consisting 6% VT40%
+
+95
+00:04:17,030 --> 00:04:19,350
+LQD from Project 2, so the retained
+
+96
+00:04:19,350 --> 00:04:21,190
+benchmarks produced an
+
+97
+00:04:21,190 --> 00:04:24,150
+annualized historical return
+
+98
+00:04:24,590 --> 00:04:27,230
+of about 7% and annualized sample
+
+99
+00:04:27,230 --> 00:04:29,550
+volatility of about 2.3%.
+
+100
+00:04:29,830 --> 00:04:31,270
+Historically, the monthly returns are
+
+101
+00:04:31,270 --> 00:04:34,070
+annualized using 12 periods, while
+
+102
+00:04:34,070 --> 00:04:36,750
+monthly sample volatility is annualized
+
+103
+00:04:36,750 --> 00:04:38,790
+using the square root of 12. I
+
+104
+00:04:38,790 --> 00:04:40,430
+distinguished historical performance from
+
+105
+00:04:40,430 --> 00:04:42,190
+forward-looking expected returns, so
+
+106
+00:04:42,190 --> 00:04:45,170
+these benchmarks do not establishthat
+
+107
+00:04:45,490 --> 00:04:47,930
+the proposed portfolio were
+
+108
+00:04:47,930 --> 00:04:50,370
+outperformed. The current portfolio, the
+
+109
+00:04:50,370 --> 00:04:52,370
+historical benchmark also contained
+
+110
+00:04:52,370 --> 00:04:54,490
+different fixed income exposures, which
+
+111
+00:04:54,490 --> 00:04:56,290
+is an important limitation when
+
+112
+00:04:56,690 --> 00:04:58,210
+interpreting the comparison. Go
+
+113
+00:05:03,330 --> 00:05:04,770
+back to the code here.
+
+114
+00:05:07,410 --> 00:05:10,250
+This is kind of the portfolio stresstest.
+
+115
+00:05:17,560 --> 00:05:19,080
+So I'm now going to demonstrate a known
+
+116
+00:05:19,080 --> 00:05:21,520
+answer validation test by changing a
+
+117
+00:05:21,520 --> 00:05:23,920
+material portfolio risk assumption. The
+
+118
+00:05:23,920 --> 00:05:25,160
+original negative 10%
+
+119
+00:05:29,360 --> 00:05:32,200
+VT scenarios results in a 6%
+
+120
+00:05:32,280 --> 00:05:34,840
+portfolio stress loss equivalent
+
+121
+00:05:34,960 --> 00:05:36,680
+to a $60,000.
+
+122
+00:05:38,440 --> 00:05:40,520
+I would change the VT scenario return and
+
+123
+00:05:40,520 --> 00:05:42,520
+compare the actual system output against
+
+124
+00:05:43,080 --> 00:05:45,120
+an independently calculated expected
+
+125
+00:05:45,120 --> 00:05:47,400
+result. After running the test, if the
+
+126
+00:05:47,400 --> 00:05:48,480
+result matches,
+
+127
+00:05:50,440 --> 00:05:52,800
+it's going to be the expected result. So
+
+128
+00:05:52,800 --> 00:05:55,600
+this validates the specific portion of
+
+129
+00:05:55,600 --> 00:05:58,560
+the portfolio stress calculation. I can
+
+130
+00:05:58,560 --> 00:06:00,240
+also increase the negative scenario to
+
+131
+00:06:00,240 --> 00:06:02,240
+test whether the portfolio exceeds its
+
+132
+00:06:02,240 --> 00:06:05,200
+maximum permitted stress loss. So this
+
+133
+00:06:05,200 --> 00:06:05,720
+robust
+
+134
+00:06:09,960 --> 00:06:11,280
+boundary condition test.
+
+135
+00:06:15,440 --> 00:06:17,520
+to the AI Assumption Challenger.
+
+136
+00:06:18,880 --> 00:06:20,760
+The generative AI component is designed
+
+137
+00:06:20,760 --> 00:06:21,520
+to challenge
+
+138
+00:06:23,840 --> 00:06:26,480
+corporate valuation assumptions. This
+
+139
+00:06:26,480 --> 00:06:28,840
+prompt restricts proposed changes to
+
+140
+00:06:28,840 --> 00:06:31,440
+specified financial variables
+
+141
+00:06:32,000 --> 00:06:33,600
+and requests a structured response
+
+142
+00:06:33,600 --> 00:06:34,960
+containing source, attribution,
+
+143
+00:06:34,960 --> 00:06:37,120
+rationale, uncertainty, and verification.
+
+144
+00:06:37,660 --> 00:06:39,940
+The objective is to maintain traceability
+
+145
+00:06:39,940 --> 00:06:41,900
+between source evidence, the AI-generated
+
+146
+00:06:41,900 --> 00:06:43,660
+proposal, and the financial model. A
+
+147
+00:06:43,740 --> 00:06:46,300
+critical cross-component failure
+
+148
+00:06:46,300 --> 00:06:48,060
+condition occurs when valuation inputs
+
+149
+00:06:48,780 --> 00:06:50,820
+cannot be independently verified. In that
+
+150
+00:06:50,820 --> 00:06:52,860
+situation, the corporate valuation is not
+
+151
+00:06:52,860 --> 00:06:54,580
+considered reliable for investment
+
+152
+00:06:54,580 --> 00:06:57,460
+sizing. The portfolio component suspends
+
+153
+00:06:57,460 --> 00:06:58,940
+allocation rather than producing a
+
+154
+00:06:58,940 --> 00:07:01,660
+misleading recommendation. This
+
+155
+00:07:01,660 --> 00:07:03,620
+represents a fail-safe approach to model
+
+156
+00:07:03,620 --> 00:07:05,220
+risk and demonstrates less financial
+
+157
+00:07:05,220 --> 00:07:07,910
+integritytakes priority over producing an
+
+158
+00:07:07,910 --> 00:07:08,790
+actionable input.
+
+159
+00:07:12,070 --> 00:07:14,150
+Now to evidence and report slide.
+
+160
+00:07:16,550 --> 00:07:18,790
+The downloadable run reports show
+
+161
+00:07:18,790 --> 00:07:20,470
+audibility, transparency,
+
+162
+00:07:20,470 --> 00:07:22,590
+reproducibility. The system does not
+
+163
+00:07:22,590 --> 00:07:24,150
+claim continuous monitoring or
+
+164
+00:07:24,150 --> 00:07:27,110
+automatically update market data.
+
+165
+00:07:27,590 --> 00:07:29,350
+Although it runs, additional point in
+
+166
+00:07:29,350 --> 00:07:31,110
+time validation and independent testing
+
+167
+00:07:31,110 --> 00:07:33,430
+are necessary before authorizing
+
+168
+00:07:34,110 --> 00:07:34,450
+decisions.

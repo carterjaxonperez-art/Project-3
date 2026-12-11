@@ -13,9 +13,9 @@ This is a working draft, not a verified copy of the official course template. Th
 | 7 | Video 1 | **INCOMPLETE — add YouTube URL, actual title and duration** | Not recorded or verified |
 | 8 | Video 2 | **INCOMPLETE — add YouTube URL, actual title and duration** | Not recorded or verified |
 | 9 | Video 3 | **INCOMPLETE — add YouTube URL, actual title and duration** | Not recorded or verified |
-| 10 | Video 1 transcript | **INCOMPLETE — add GitHub URL to corrected `docs/transcript-video-1.txt`** | Not created |
-| 11 | Video 2 transcript | **INCOMPLETE — add GitHub URL to corrected `docs/transcript-video-2.txt`** | Not created |
-| 12 | Video 3 transcript | **INCOMPLETE — add GitHub URL to corrected `docs/transcript-video-3.txt`** | Not created |
+| 10 | Video 1 transcript | [Video 1 transcript](https://github.com/carterjaxonperez-art/Project-3/blob/main/docs/transcript-video-1.txt) | Imported from supplied captions; name redacted; accuracy and caption review outstanding |
+| 11 | Video 2 transcript | [Video 2 transcript](https://github.com/carterjaxonperez-art/Project-3/blob/main/docs/transcript-video-2.txt) | Imported from supplied captions; name redacted; accuracy and caption review outstanding |
+| 12 | Video 3 transcript | [Video 3 transcript](https://github.com/carterjaxonperez-art/Project-3/blob/main/docs/transcript-video-3.txt) | Imported from supplied captions; name redacted; accuracy and caption review outstanding |
 | 13 | Launch-post draft | [Launch-post draft](https://github.com/carterjaxonperez-art/Project-3/blob/main/docs/launch-post.md) | Present; publishing is optional |
 | 14 | AI-component pointer | [Purdue AI call](https://github.com/carterjaxonperez-art/Project-3/blob/main/src/ai_analyst.py) and [validation evidence](https://github.com/carterjaxonperez-art/Project-3/blob/main/docs/validation-and-ai-use.md) | Call: `challenge`; checks: `src/ai_guardrails.py:validate`; actual Purdue interaction and human review remain undocumented |
 

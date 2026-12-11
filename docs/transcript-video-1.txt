@@ -1,0 +1,417 @@
+Transcript from supplied subtitle file. Speaker name redacted for repository privacy. Captions are unverified and require student review against the recording.
+
+1
+00:00:00,590 --> 00:00:02,510
+Hello, my name is [name redacted] and this
+
+2
+00:00:02,510 --> 00:00:05,070
+is my Finance 439 Capstone
+
+3
+00:00:05,070 --> 00:00:07,310
+Capital Precision Lab. So I use
+
+4
+00:00:07,310 --> 00:00:09,710
+generative AI to assist with some of the
+
+5
+00:00:09,710 --> 00:00:11,630
+software development, financial analysis,
+
+6
+00:00:11,630 --> 00:00:13,430
+debugging and challenging the value
+
+7
+00:00:13,430 --> 00:00:16,390
+assumptions. However, all the analytical
+
+8
+00:00:16,390 --> 00:00:19,150
+judgment in the final
+
+9
+00:00:19,150 --> 00:00:21,190
+committee decision were on my own. This
+
+10
+00:00:21,190 --> 00:00:23,110
+system is for educational purposes only
+
+11
+00:00:23,110 --> 00:00:25,390
+and it is not investment advice.
+
+12
+00:00:26,190 --> 00:00:28,510
+My objective was to create an
+
+13
+00:00:29,100 --> 00:00:31,380
+integrated financial analysis system that
+
+14
+00:00:31,380 --> 00:00:32,860
+connects corporate valuation with
+
+15
+00:00:32,860 --> 00:00:34,940
+investment portfolio decision making.
+
+16
+00:00:36,300 --> 00:00:38,220
+Rather than developing an entirely new
+
+17
+00:00:38,220 --> 00:00:39,820
+financial system, I kind of reused
+
+18
+00:00:39,820 --> 00:00:42,700
+components from project 1 and 2. From
+
+19
+00:00:42,780 --> 00:00:45,260
+project 1, I retained my Tesla
+
+20
+00:00:45,260 --> 00:00:48,140
+discounted cash flow
+
+21
+00:00:48,140 --> 00:00:50,220
+valuation including revenue forecasts,
+
+22
+00:00:50,220 --> 00:00:52,620
+operating margins, capital expenditures,
+
+23
+00:00:53,420 --> 00:00:54,980
+free cash flow and the weighted average
+
+24
+00:00:54,980 --> 00:00:56,740
+cost of capital. From project two, I
+
+25
+00:00:56,740 --> 00:00:59,100
+retain portfolio analysis and historical
+
+26
+00:00:59,100 --> 00:01:01,500
+benchmark calculations. The purpose of
+
+27
+00:01:01,500 --> 00:01:04,260
+integrating these components is to
+
+28
+00:01:04,260 --> 00:01:06,140
+translate corporate level financial
+
+29
+00:01:06,140 --> 00:01:08,900
+fundamentals into portfolio level
+
+30
+00:01:08,900 --> 00:01:10,460
+investment decisions. So Tesla's
+
+31
+00:01:10,460 --> 00:01:12,060
+interesting valuation and downside
+
+32
+00:01:12,060 --> 00:01:14,300
+exposure are intended to inform
+
+33
+00:01:21,190 --> 00:01:22,870
+Informed position sizing, capital
+
+34
+00:01:22,870 --> 00:01:25,390
+allocation, and portfolio risk creates a
+
+35
+00:01:25,390 --> 00:01:27,110
+material connection between corporate
+
+36
+00:01:27,110 --> 00:01:28,550
+finance and investment management rather
+
+37
+00:01:28,550 --> 00:01:30,950
+than treating them as an independent
+
+38
+00:01:30,950 --> 00:01:31,750
+analysis.
+
+39
+00:01:34,450 --> 00:01:36,690
+So my original valuation work focused
+
+40
+00:01:36,690 --> 00:01:38,450
+primarily on determining whether Tesla
+
+41
+00:01:38,450 --> 00:01:40,810
+was overvalued or undervalued. The
+
+42
+00:01:40,810 --> 00:01:43,170
+integrated system expands that question
+
+43
+00:01:43,170 --> 00:01:44,530
+by considering whether Tesla is
+
+44
+00:01:44,530 --> 00:01:46,170
+appropriate for a particular investment
+
+45
+00:01:46,170 --> 00:01:48,290
+mandate, given the portfolio's risk
+
+46
+00:01:48,290 --> 00:01:50,250
+tolerance, liquidity requirements, and
+
+47
+00:01:50,250 --> 00:01:52,610
+concentration limits. The important
+
+48
+00:01:52,610 --> 00:01:55,050
+evolution is moving from a standalone
+
+49
+00:01:55,130 --> 00:01:56,690
+valuation towards a more conditional
+
+50
+00:01:56,690 --> 00:01:58,050
+risk-aware committee
+
+51
+00:02:00,170 --> 00:02:02,980
+decision. also
+
+52
+00:02:02,980 --> 00:02:04,500
+separates the attractiveness of the
+
+53
+00:02:04,500 --> 00:02:05,660
+investment from the
+
+54
+00:02:06,860 --> 00:02:09,540
+reliability of the analytical system
+
+55
+00:02:09,540 --> 00:02:12,460
+itself. This
+
+56
+00:02:12,460 --> 00:02:15,180
+is version A or this is version
+
+57
+00:02:15,180 --> 00:02:15,660
+B.
+
+58
+00:02:19,900 --> 00:02:22,540
+So for the AI Assumption tab,
+
+59
+00:02:23,420 --> 00:02:25,900
+the intended load-bearing generative AI
+
+60
+00:02:25,900 --> 00:02:27,740
+component is the AI Assumption
+
+61
+00:02:27,740 --> 00:02:30,720
+Challenger. Instead of using AI
+
+62
+00:02:30,720 --> 00:02:32,400
+just to summarize financial results, the
+
+63
+00:02:32,400 --> 00:02:34,240
+Challenger is designed to evaluate
+
+64
+00:02:34,240 --> 00:02:37,200
+financial evidence and propose a material
+
+65
+00:02:37,200 --> 00:02:39,680
+change to either automotive gross margin
+
+66
+00:02:39,680 --> 00:02:42,160
+or capital expenditure. The AI is
+
+67
+00:02:42,160 --> 00:02:44,560
+instructed to provide a source excerpt,
+
+68
+00:02:44,920 --> 00:02:46,400
+proposed assumption, rationale,
+
+69
+00:02:46,400 --> 00:02:48,720
+certainty, and valuation requirements.
+
+70
+00:02:49,260 --> 00:02:51,980
+through a structured JSON response. AI
+
+71
+00:02:51,980 --> 00:02:53,620
+generated information is treated as
+
+72
+00:02:53,620 --> 00:02:56,260
+untrusted until it's verified. This is a
+
+73
+00:02:56,260 --> 00:02:58,340
+human in the loop process intended to
+
+74
+00:02:58,340 --> 00:02:59,740
+reduce the hallucination risk,
+
+75
+00:02:59,740 --> 00:03:01,500
+unsupported assumptions, and model risk.
+
+76
+00:03:01,980 --> 00:03:03,740
+The financial calculations remain
+
+77
+00:03:03,740 --> 00:03:06,060
+deterministic. AI proposes
+
+78
+00:03:06,540 --> 00:03:08,620
+changes while the financial engineer
+
+79
+00:03:08,620 --> 00:03:10,100
+actually determines the mathematical
+
+80
+00:03:10,100 --> 00:03:12,300
+consequences. AI does not independently
+
+81
+00:03:12,300 --> 00:03:13,420
+authorize a trade.
+
+82
+00:03:15,740 --> 00:03:18,180
+So we can mess around here with
+
+83
+00:03:26,070 --> 00:03:26,950
+This here.
+
+84
+00:03:29,110 --> 00:03:31,950
+And on to the evidence and report.
+
+85
+00:03:35,150 --> 00:03:36,390
+One of the most important lessons from
+
+86
+00:03:36,390 --> 00:03:37,830
+developing the system was that
+
+87
+00:03:38,150 --> 00:03:39,350
+functioning application does not
+
+88
+00:03:39,350 --> 00:03:41,110
+automatically mean the system is decision
+
+89
+00:03:41,110 --> 00:03:43,430
+ready. I identified a point in time where
+
+90
+00:03:43,430 --> 00:03:45,910
+consistency issues
+
+91
+00:03:45,910 --> 00:03:48,710
+involving the fiscal year, financial cash
+
+92
+00:03:48,710 --> 00:03:50,230
+flows, forecast cash flows, and
+
+93
+00:03:50,230 --> 00:03:52,400
+historical market price. This creates a
+
+94
+00:03:52,400 --> 00:03:54,520
+valuation timing mismatch that can affect
+
+95
+00:03:54,520 --> 00:03:57,160
+interesting value as well as portfolio
+
+96
+00:03:57,200 --> 00:03:59,040
+allocation. So rather than concealing
+
+97
+00:03:59,040 --> 00:04:01,280
+this limitation, the system explicitly
+
+98
+00:04:01,280 --> 00:04:03,680
+identifies and spends position sizing
+
+99
+00:04:03,680 --> 00:04:06,520
+when material inputs are unverified.
+
+100
+00:04:06,520 --> 00:04:09,280
+So overall, Capital Decision Lab
+
+101
+00:04:09,280 --> 00:04:11,160
+demonstrates how generative AI can help
+
+102
+00:04:11,160 --> 00:04:13,280
+support some of that financial reasoning
+
+103
+00:04:13,720 --> 00:04:15,480
+while preserving that independent
+
+104
+00:04:15,480 --> 00:04:18,000
+verification, that human accountability.
