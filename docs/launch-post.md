@@ -1,25 +1,81 @@
-OpenAI Codex assisted with source inspection, code, tests and this draft.
+# Capital Decision Lab: From Corporate Valuation to Portfolio Decisions
 
-The student owns the analysis and final decision after independent review. This project is educational, not investment advice.
+*Integrating Corporate Finance, Investment Management, and Generative AI*
 
-# Capital Decision Lab: connecting a valuation to a portfolio decision
+*OpenAI Codex assisted with source inspection, software development, testing, and drafting. The student retains ownership of the analysis and final decisions following independent review. This project is educational and does not constitute investment advice.*
 
-*Draft for student review. The prototype is incomplete and is not ready for investment decisions or publication as a finished product.*
+## Moving Beyond Traditional Valuation
 
-A valuation is a starting point for a portfolio decision. It can help an analyst ask what a business might be worth under a set of assumptions. But an investment committee also needs to understand how much it can hold, what funds the purchase, and how a bad scenario affects the rest of the portfolio. A company may look attractive on its own and still be an inappropriate addition to a particular mandate.
+A valuation is the starting point of an investment decision, not the final answer. Although a discounted cash flow model can estimate a company's intrinsic value, an investment committee must also consider position sizing, funding sources, downside exposure, and portfolio constraints. An attractive standalone investment does not necessarily represent an appropriate addition to a portfolio.
 
-Capital Decision Lab is an effort to connect those questions. The current prototype combines a Tesla corporate-finance model from earlier coursework with portfolio and mandate concepts from the investment-management project. The Tesla work contributed operating scenarios and discounted cash flow calculations. The portfolio work contributed historical benchmark calculations and a framework for reviewing allocation constraints. The purpose is not to produce a single automatic stock pick. It is to make the assumptions and decision boundaries visible.
+Capital Decision Lab was developed to bridge this gap by integrating corporate finance, investment management, and generative AI into a unified decision-support system. Its objective is to produce transparent, reproducible, and financially defensible analysis rather than an automated stock recommendation.
 
-The corporate model begins with reported historical operating figures and makes proposed forecasts of revenue, margins, capital spending, and working capital. It converts those forecasts into unlevered free cash flow and discounts them to produce scenario values. Those scenarios are conditional. They depend on the assumptions, the quality and timing of the underlying data, and the treatment of cash, debt, and shares.
+## Integrating Corporate Finance and Investment Management
 
-The portfolio side consumes a structured valuation result. In a specified stress scenario, the model combines the security's estimated scenario change with assumptions for existing holdings and the asset that would fund a purchase. A proposed position cap, reserve requirement, and total stress-loss budget can restrict an allocation. A test using invented values demonstrates the interaction: even an attractive standalone valuation can be restricted by the portfolio risk budget. That test is an illustration of the logic, not evidence that any real investment is attractive.
+Capital Decision Lab builds upon two previously developed financial analysis projects. The corporate finance component incorporates a Tesla valuation model, including operating forecasts, scenario analysis, and discounted cash flow calculations. The investment management component incorporates historical benchmark calculations, portfolio construction, and investment mandate constraints.
 
-AI has a narrower role. The assumption challenger is designed to interpret a supplied financial excerpt and propose a bounded change to an operating assumption. A response must follow a schema, identify a source, include an exact excerpt, and pass numeric and parameter checks. The analyst must inspect the evidence and approve any change. The application then recalculates using deterministic finance functions. Those checks cannot establish that a source is authentic or that the AI's interpretation is correct; the human reviewer must do that work.
+The integration establishes a material cross-component dependency. Corporate valuation outputs directly inform portfolio risk calculations, meaning changes in valuation assumptions can influence downside exposure, available risk capacity, and potential position sizing.
 
-One useful finding from development came from comparing the retained Tesla inputs with the company's annual filing. The prior model's share figure matched a dated count of shares outstanding, but it had not been established as an appropriate diluted count for the valuation. The historical CSV also contained an R&D figure that differed from the filing. Those findings are reasons to reconcile the data, not reasons to claim that the corrected model is already complete.
+The corporate model begins with reported historical operating results and develops proposed forecasts for revenue growth, operating margins, capital expenditures, and working capital. These operating drivers are converted into unlevered free cash flow and discounted using the weighted average cost of capital (WACC).
 
-The prototype currently defers both the investment action and the system-use decision. Its retained historical price, forecast timing, share count, and enterprise-to-equity bridge are not yet sufficiently aligned. Portfolio look-through, liquidity, and turnover also need more work. An automated test passing does not resolve these gaps. A genuine AI challenge and the student's independently authored locked prediction remain outstanding.
+Bear, base, and bull scenarios allow the analyst to evaluate how different assumptions influence estimated intrinsic value. These estimates remain conditional on data quality, forecast methodology, terminal value, and an accurate enterprise-to-equity value reconciliation.
 
-The intended application is a transparent decision-support workflow for an analyst or committee: inspect assumptions, understand the effect of a scenario, and see when constraints block a position. Before that use is justified, the project needs an independently reconciled data snapshot, a properly timed valuation, additional tests, and a clean-environment reproduction. The final recommendation belongs to the student after review. The prototype is not a live market-monitoring service and is not investment advice.
+## Portfolio Construction and Risk Management
 
-Future work could improve source capture, mandate coverage, scenario design, and monitoring. Those features would be useful only if they remain traceable and do not hide uncertainty behind a polished dashboard. The strongest outcome is a decision the analyst can explain and defend, including when the appropriate answer is to wait for better evidence.
+The investment component consumes the bear-case implied valuation return from the corporate finance model. This downside estimate is combined with stress assumptions for existing portfolio holdings and the asset funding a potential investment.
+
+The illustrative portfolio consists of 40% BIL and 60% VT. Under a proposed scenario in which VT declines by 10% and BIL experiences no loss, the existing portfolio experiences a 6% stress loss.
+
+The allocation framework incorporates proposed constraints, including a maximum position size, minimum liquidity reserve, and total portfolio stress-loss budget.
+
+A controlled test using synthetic inputs demonstrates that an attractive standalone valuation can still be restricted by portfolio-level risk constraints. This reinforces a fundamental investment principle: potential returns must be evaluated alongside downside exposure, risk capacity, and investment mandate compliance.
+
+## Generative AI and Human Oversight
+
+Generative AI is designed to perform a substantive analytical function rather than simply summarize financial outputs.
+
+The AI assumption challenger interprets supplied financial evidence and proposes bounded changes to operating assumptions. Responses must follow a structured schema, identify supporting sources, include exact evidence excerpts, and satisfy numerical and parameter validation checks.
+
+The analyst must independently review the evidence before approving any proposed adjustment. Once approved, deterministic financial functions recalculate valuation and portfolio outputs.
+
+This approach establishes a controlled connection between qualitative financial interpretation and quantitative financial analysis. It also emphasizes human-in-the-loop decision-making, assumption challenging, and model-risk management.
+
+Automated validation cannot guarantee source authenticity or accurate financial interpretation. Therefore, independent human verification remains essential, and final decision authority belongs to the analyst.
+
+## Model Validation and Limitations
+
+During development, comparing retained Tesla financial inputs with the company's annual filing identified material discrepancies. The retained share count represented a dated shares-outstanding figure rather than a verified diluted share count appropriate for the valuation date. Additionally, the historical dataset contained a research and development expense figure that differed from the annual filing.
+
+These findings demonstrate the importance of data lineage, source reconciliation, temporal consistency, and independent verification.
+
+Additional limitations include verification of the retained $354.72 historical share price, forecast discounting alignment, enterprise-to-equity value reconciliation, portfolio look-through exposure, liquidity, and turnover.
+
+Although automated testing provides evidence of specific system functionality, passing tests does not independently establish financial validity. A genuine human-reviewed AI challenge, an independently authored locked prediction, and clean-environment reproducibility remain outstanding.
+
+## Investment Committee Recommendation
+
+**Investment Action: DEFER**
+
+Maintain a 0% Tesla allocation within the illustrative portfolio until a defensible intrinsic valuation, acceptable downside exposure, and mandate-compliant position size can be established.
+
+**System Decision-Use Verdict: REVISE**
+
+Retain the integrated analytical architecture while correcting material financial, technical, and governance deficiencies before approving the system for decision use.
+
+These decisions are intentionally independent. A reliable analytical system does not guarantee an attractive investment opportunity, and an attractive investment opportunity does not justify approving an inadequately validated system.
+
+## Future Development and Monitoring
+
+Future development should prioritize independently reconciled financial inputs, consistent valuation timing, expanded mandate coverage, sensitivity analysis, failure-mode testing, and documented AI validation.
+
+The system should be reassessed following new financial filings, market price updates, material changes in operating assumptions, or changes in portfolio risk exposure. Decision use should be suspended whenever critical inputs are missing, validation fails, or investment mandate constraints are violated.
+
+## Conclusion
+
+Capital Decision Lab demonstrates how corporate valuation, portfolio construction, generative AI, and financial governance can be integrated into a unified decision-support framework.
+
+The project's central lesson is that effective financial analysis requires more than calculating an estimated share price. It requires understanding assumptions, evaluating portfolio-level consequences, establishing risk boundaries, and independently validating results.
+
+The ultimate objective is a transparent, reproducible, and financially defensible decision that an analyst can explain to an investment committee, even when the appropriate recommendation is to defer action.
+
+*Capital Decision Lab remains an educational prototype and is not approved for live investment decision use.*
