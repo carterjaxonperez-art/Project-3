@@ -1,4 +1,4 @@
-# Capstone submission manifest — DRAFT / INCOMPLETE
+# Capstone submission manifest — 
 
 This is a working draft, not a verified copy of the official course template. The published architecture calls for 14 rows; the exact row labels in the current Brightspace template have not been verified. Before submitting, transfer this information into that template and preserve its labels. Repository entries below link to existing files; instructional-team access, recordings and student approvals are not confirmed. Video locations must be YouTube links.
 
