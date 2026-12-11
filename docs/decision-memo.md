@@ -1,4 +1,4 @@
-OpenAI Codex assisted with source inspection, code, tests and this draft.
+
 
 The analysis and final decision belong to the student and require independent review. Educational use only; not investment advice.
 
@@ -16,4 +16,3 @@ The portfolio prototype consumes the bear-case valuation return, combines it wit
 
 The proposed system verdict could be reconsidered after independently reconciling the share count, bridge and as-of timing; verifying the market snapshot; implementing missing mandate checks; reconciling the DCF independently; completing cold-run and failure tests; and obtaining a real, human-reviewed AI challenge. Reassess after each new filing and price refresh; suspend use on missing or mismatched inputs or a failed mandate check. Quantitative thresholds remain proposed until the student approves them.
 
-**Committee ask:** defer both investment action and decision-use approval while the above evidence is completed. The student must review this draft and make the final decision. See [validation and AI use](validation-and-ai-use.md).
